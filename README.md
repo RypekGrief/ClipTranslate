@@ -1,19 +1,18 @@
-![Downloads](https://img.shields.io/github/downloads/RypekGrief/ClipTranslate/total)
-![Status](https://img.shields.io/badge/Status-Active-brightgreen)
-[![Latest Release](https://img.shields.io/github/v/release/RypekGrief/ClipTranslate)](https://github.com/RypekGrief/ClipTranslate/releases)
-![Platform](https://img.shields.io/badge/Platform-Windows-0078D6?logo=windows) 
-![License](https://img.shields.io/badge/License-MIT-blue)
-# ⚠️ Warning
-
-Since this application interferes slightly with the keyboard, you may be blocked and banned by Anti-cheat applications. Please use at your own risk.
-
-
 # ClipTranslate
 
 ### Description
 
 **ClipTranslate** is a lightweight translation application for Windows. It instantly translates the selected text into your preferred language using the shortcut **Ctrl + Shift + X**. If Auto-Paste is active, it automatically copies the translated result to the clipboard and pastes it back into the active application. If Auto Paste is not active, the translation window will open when you press **Ctrl + Shift + X**.
 
+![Downloads](https://img.shields.io/github/downloads/RypekGrief/ClipTranslate/total)
+![Status](https://img.shields.io/badge/Status-Active-brightgreen)
+[![Latest Release](https://img.shields.io/github/v/release/RypekGrief/ClipTranslate)](https://github.com/RypekGrief/ClipTranslate/releases)
+![Platform](https://img.shields.io/badge/Platform-Windows-0078D6?logo=windows) 
+![License](https://img.shields.io/badge/License-MIT-blue)
+
+# ⚠️ Warning
+
+Since this application interferes slightly with the keyboard, you may be blocked and banned by Anti-cheat applications. Please use at your own risk.
 
 
 ## Installation
